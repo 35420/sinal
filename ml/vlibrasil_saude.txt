@@ -1,0 +1,141 @@
+# Sinais da base V-LIBRASIL (UFPE) escolhidos para o SinalSaúde.
+# Nomes exatamente como na coluna "class" do annotations.csv da base.
+# Cada sinal tem até 3 vídeos (um por articulador). Total: 117 sinais, 351 vídeos (todos com 3).
+#
+# Uso: só depois da permissão dos autores (pedido escrito em 2026-12-01).
+# Até lá, o modelo treinado com estes sinais NÃO vai para o APK nem para o GitHub.
+#
+# Faltam na base (precisam de outra fonte): febre, alergia, diarreia, tontura
+# (só existe "Tonto (confuso)"), dor (sozinha), barriga/estômago, injeção, exame,
+# coceira. "Vacina" já existe na MINDS-Libras.
+
+# Sintomas e como a pessoa se sente
+Dor de cabeça
+Dor de garganta
+Dor de ouvido
+Doloroso
+Doente
+Pessoa doente
+Machucar
+Tosse
+Espirrar
+Nariz escorrendo
+Vomitar
+Tonto (confuso)
+Cansado
+Arrepios
+Suor
+Frio
+Quente
+Sangue
+Mordida (picada)
+Cair
+Acidente
+Com sede
+Fome
+Respirar
+Sofrer
+Nervoso
+Angustiado
+Preocupação
+Triste
+Deprimir
+Com medo
+Dormir
+
+# Saúde da mulher
+Grávida
+Menstruar
+Aborto
+Seios
+
+# Doenças
+Caxumba
+Sarampo
+
+# Atendimento
+Médico (doutor)
+Enfermeira
+Hospital
+Emergência
+Urgente
+Medicamento
+Medicina
+Cirurgia
+Termômetro
+Temperatura
+Pressão
+Pulsar
+Psiquiatra
+Ajudar
+Cadeira de rodas
+Aparelho auditivo
+Surdo
+Cego
+
+# Corpo
+Corpo
+Cabeça
+Face (rosto)
+Testa
+Olho
+Nariz
+Garganta
+Queixo
+Mandíbula
+Coração
+Pulmões
+Tórax
+Cintura
+Mãos
+Dedo
+Polegar
+Cotovelo
+Pé
+Pele
+Osso
+Veia
+
+# Hábitos
+Comer
+Água
+Banheiro
+Álcool
+Cigarro
+Bêbado
+Perder peso
+Obeso
+
+# Conversa básica
+Sim
+Não
+Por favor
+Obrigado
+Desculpa
+Oi
+Onde
+Quando
+O quê?
+Quantos
+Agora
+Ontem
+Amanhã
+Hora
+Dia
+Noite
+Manhã
+Todo dia
+Muito
+Pouco
+Melhor
+Pior
+Bem
+Ruim
+Nome
+Telefone
+Família
+Mãe
+Pai
+Filho
+Filha
+Bebê

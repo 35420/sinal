@@ -1,0 +1,119 @@
+@import 'tailwindcss';
+
+/*
+ * Design tokens (docs/PLAN.md, seção 7).
+ * Contraste conferido: todas as combinações abaixo passam de 4.5:1 (WCAG AA).
+ */
+@theme {
+  --color-ink: #111827;
+  --color-paper: #ffffff;
+  --color-surface: #f1f5f9;
+  --color-primary: #0b4f8a;
+  --color-urgent: #a31515;
+  --color-confirm: #14612e;
+  --color-attention: #fde68a;
+
+  /* Tons de apoio (derivados, revisão visual):
+     line  #64748B: borda de controles, 4.7:1 no branco (WCAG 1.4.11 pede 3:1);
+     muted #475569: texto secundário, 7.6:1 no branco e 6.9:1 na superfície;
+     primary-soft #E6EEF6: fundo leve para destaques azuis, texto ink 15:1. */
+  --color-line: #64748b;
+  --color-muted: #475569;
+  --color-primary-soft: #e6eef6;
+
+  --font-sans: 'Atkinson Hyperlegible', system-ui, sans-serif;
+
+  /* Base de 18 px e títulos de 28 px, em rem para respeitar o zoom do usuário. */
+  --text-base: 1.125rem;
+  --text-base--line-height: 1.5;
+  --text-title: 1.75rem;
+  --text-title--line-height: 1.25;
+}
+
+/* Tela baixa (zoom grande ou celular deitado): barras fixas viram normais,
+   para não cobrirem o conteúdo (WCAG 1.4.10 e 2.4.11). */
+@custom-variant short (@media (max-height: 30rem));
+
+/* Barras do celular (hora e notificações em cima, gestos embaixo). O app ocupa a tela
+   inteira, então cabeçalhos e rodapés deixam este espaço livre. No Android, o Capacitor
+   também informa os valores em --safe-area-inset-*. */
+:root {
+  --safe-top: max(env(safe-area-inset-top, 0px), var(--safe-area-inset-top, 0px));
+  --safe-bottom: max(env(safe-area-inset-bottom, 0px), var(--safe-area-inset-bottom, 0px));
+  --safe-left: max(env(safe-area-inset-left, 0px), var(--safe-area-inset-left, 0px));
+  --safe-right: max(env(safe-area-inset-right, 0px), var(--safe-area-inset-right, 0px));
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    /* Barras fixas em cima e embaixo não podem esconder o item focado (WCAG 2.4.11). */
+    scroll-padding-top: calc(5.5rem + var(--safe-top));
+    scroll-padding-bottom: 7rem;
+  }
+
+  body {
+    /* Fundo cinza-claro e conteúdo em cartões brancos: separa as áreas sem enfeite. */
+    @apply bg-surface font-sans text-base text-ink antialiased;
+    min-height: 100dvh;
+    /* Celular deitado com recorte da câmera. */
+    padding-right: var(--safe-right);
+    padding-left: var(--safe-left);
+  }
+
+  /* Foco sempre visível: anel escuro com borda branca, visível em fundo claro e colorido. */
+  :focus-visible {
+    outline: 4px solid var(--color-ink);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px var(--color-paper);
+  }
+
+  /* Título recebe foco ao trocar de tela (para leitor de tela), sem mostrar anel. */
+  h1:focus {
+    outline: none;
+    box-shadow: none;
+  }
+}
+
+/* Grade de escolhas: quantas colunas couberem com no mínimo 14rem cada.
+   Em celular estreito (ou com zoom de 200%) vira uma coluna, e o texto não
+   quebra letra por letra. Em tablet, duas ou mais colunas. */
+.choice-grid {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+}
+
+/* Mesma ideia para os números de 0 a 10, com botões menores. */
+.number-grid {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 5rem), 1fr));
+}
+
+/* Regiões do mapa do corpo: o contorno do SVG não aceita outline, então o foco
+   aparece como borda tracejada grossa (forma diferente, não só cor). */
+.body-region {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.body-region:focus {
+  outline: none;
+  box-shadow: none;
+}
+.body-region:focus-visible {
+  stroke-width: 6px;
+  stroke-dasharray: 8 4;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

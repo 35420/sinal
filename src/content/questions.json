@@ -1,0 +1,266 @@
+[
+  {
+    "id": "q_medicine_allergy",
+    "labelPt": "Tem alergia a remédio?",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/q_medicine_allergy.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "category": "medicines",
+    "kind": "yesno"
+  },
+  {
+    "id": "q_daily_medicine",
+    "labelPt": "Toma remédio todo dia?",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/q_daily_medicine.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "category": "medicines",
+    "kind": "yesno"
+  },
+  {
+    "id": "q_medicine_today",
+    "labelPt": "Tomou remédio hoje?",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/q_medicine_today.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "category": "medicines",
+    "kind": "yesno"
+  },
+  {
+    "id": "q_high_blood_pressure",
+    "labelPt": "Tem pressão alta?",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/q_high_blood_pressure.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "category": "history",
+    "kind": "yesno"
+  },
+  {
+    "id": "q_diabetes",
+    "labelPt": "Tem diabetes?",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/q_diabetes.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "category": "history",
+    "kind": "yesno"
+  },
+  {
+    "id": "q_heart_problem",
+    "labelPt": "Tem problema no coração?",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/q_heart_problem.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "category": "history",
+    "kind": "yesno"
+  },
+  {
+    "id": "q_pregnant",
+    "labelPt": "Pode estar grávida?",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/q_pregnant.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "category": "history",
+    "kind": "yesno"
+  },
+  {
+    "id": "q_felt_before",
+    "labelPt": "Já sentiu isso antes?",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/q_felt_before.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "category": "symptoms",
+    "kind": "yesno"
+  },
+  {
+    "id": "q_worse_moving",
+    "labelPt": "Piora quando se mexe?",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/q_worse_moving.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "category": "symptoms",
+    "kind": "yesno"
+  },
+  {
+    "id": "q_had_fever",
+    "labelPt": "Teve febre?",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/q_had_fever.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "category": "symptoms",
+    "kind": "yesno"
+  },
+  {
+    "id": "q_ate_recently",
+    "labelPt": "Comeu nas últimas horas?",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/q_ate_recently.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "category": "other",
+    "kind": "yesno"
+  },
+  {
+    "id": "q_companion",
+    "labelPt": "Está com acompanhante?",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/q_companion.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "category": "other",
+    "kind": "yesno"
+  },
+  {
+    "id": "i_blood_pressure",
+    "labelPt": "Vou medir sua pressão.",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/i_blood_pressure.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "category": "exams",
+    "kind": "instruction"
+  },
+  {
+    "id": "i_temperature",
+    "labelPt": "Vou medir sua temperatura.",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/i_temperature.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "category": "exams",
+    "kind": "instruction"
+  },
+  {
+    "id": "i_examine",
+    "labelPt": "Vou examinar você.",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/i_examine.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "category": "exams",
+    "kind": "instruction"
+  },
+  {
+    "id": "i_blood_test",
+    "labelPt": "Vou tirar sangue.",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/i_blood_test.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "category": "exams",
+    "kind": "instruction"
+  },
+  {
+    "id": "i_xray",
+    "labelPt": "Você vai fazer raio-X.",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/i_xray.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "category": "exams",
+    "kind": "instruction"
+  },
+  {
+    "id": "i_medicine_application",
+    "labelPt": "Vou aplicar um remédio.",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/i_medicine_application.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "category": "exams",
+    "kind": "instruction"
+  },
+  {
+    "id": "i_wait_here",
+    "labelPt": "Espere aqui.",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/i_wait_here.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "category": "guidance",
+    "kind": "instruction"
+  },
+  {
+    "id": "i_come_with_me",
+    "labelPt": "Venha comigo.",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/i_come_with_me.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "category": "guidance",
+    "kind": "instruction"
+  },
+  {
+    "id": "i_lie_down",
+    "labelPt": "Deite-se.",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/i_lie_down.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "category": "guidance",
+    "kind": "instruction"
+  },
+  {
+    "id": "i_breathe_deeply",
+    "labelPt": "Respire fundo.",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/i_breathe_deeply.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "category": "guidance",
+    "kind": "instruction"
+  }
+]

@@ -1,0 +1,167 @@
+[
+  {
+    "id": "head",
+    "labelPt": "Cabeça",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/head.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "inPt": "na cabeça"
+  },
+  {
+    "id": "eyes",
+    "labelPt": "Olhos",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/eyes.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "inPt": "nos olhos"
+  },
+  {
+    "id": "ears",
+    "labelPt": "Ouvidos",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/ears.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "inPt": "nos ouvidos"
+  },
+  {
+    "id": "mouth",
+    "labelPt": "Boca",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/mouth.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "inPt": "na boca"
+  },
+  {
+    "id": "throat",
+    "labelPt": "Garganta",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/throat.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "inPt": "na garganta"
+  },
+  {
+    "id": "chest",
+    "labelPt": "Peito",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/chest.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "inPt": "no peito"
+  },
+  {
+    "id": "belly",
+    "labelPt": "Barriga",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/belly.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "inPt": "na barriga"
+  },
+  {
+    "id": "back",
+    "labelPt": "Costas",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/back.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "inPt": "nas costas"
+  },
+  {
+    "id": "right_arm",
+    "labelPt": "Braço direito",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/right_arm.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "inPt": "no braço direito"
+  },
+  {
+    "id": "left_arm",
+    "labelPt": "Braço esquerdo",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/left_arm.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "inPt": "no braço esquerdo"
+  },
+  {
+    "id": "right_leg",
+    "labelPt": "Perna direita",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/right_leg.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "inPt": "na perna direita"
+  },
+  {
+    "id": "left_leg",
+    "labelPt": "Perna esquerda",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/left_leg.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "inPt": "na perna esquerda"
+  },
+  {
+    "id": "genitals",
+    "labelPt": "Partes íntimas",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/genitals.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "inPt": "nas partes íntimas"
+  },
+  {
+    "id": "skin",
+    "labelPt": "Pele",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/skin.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "inPt": "na pele"
+  },
+  {
+    "id": "whole_body",
+    "labelPt": "Corpo todo",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/whole_body.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "inPt": "no corpo todo"
+  }
+]

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "pain",
+    "labelPt": "Dor",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/pain.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Dor",
+    "regionIds": [],
+    "redFlag": false,
+    "localized": true
+  },
+  {
+    "id": "fever",
+    "labelPt": "Febre",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/fever.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Febre",
+    "regionIds": [],
+    "redFlag": false,
+    "localized": false
+  },
+  {
+    "id": "shortness_of_breath",
+    "labelPt": "Falta de ar",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/shortness_of_breath.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Falta de ar",
+    "regionIds": ["chest", "throat"],
+    "redFlag": true,
+    "localized": false
+  },
+  {
+    "id": "cough",
+    "labelPt": "Tosse",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/cough.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Tosse",
+    "regionIds": ["chest", "throat"],
+    "redFlag": false,
+    "localized": false
+  },
+  {
+    "id": "dizziness",
+    "labelPt": "Tontura",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/dizziness.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Tontura",
+    "regionIds": ["head"],
+    "redFlag": false,
+    "localized": false
+  },
+  {
+    "id": "fainting",
+    "labelPt": "Desmaio",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/fainting.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Desmaio",
+    "regionIds": ["head", "whole_body"],
+    "redFlag": true,
+    "localized": false
+  },
+  {
+    "id": "nausea",
+    "labelPt": "Enjoo",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/nausea.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Enjoo",
+    "regionIds": ["belly"],
+    "redFlag": false,
+    "localized": false
+  },
+  {
+    "id": "vomiting",
+    "labelPt": "Vômito",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/vomiting.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Vômito",
+    "regionIds": ["belly"],
+    "redFlag": false,
+    "localized": false
+  },
+  {
+    "id": "diarrhea",
+    "labelPt": "Diarreia",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/diarrhea.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Diarreia",
+    "regionIds": ["belly"],
+    "redFlag": false,
+    "localized": false
+  },
+  {
+    "id": "bleeding",
+    "labelPt": "Sangramento",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/bleeding.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Sangramento",
+    "regionIds": [],
+    "redFlag": false,
+    "localized": true
+  },
+  {
+    "id": "heavy_bleeding",
+    "labelPt": "Sangramento intenso",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/heavy_bleeding.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Sangramento intenso",
+    "regionIds": [],
+    "redFlag": true,
+    "localized": true
+  },
+  {
+    "id": "itching",
+    "labelPt": "Coceira",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/itching.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Coceira",
+    "regionIds": ["skin", "eyes", "genitals"],
+    "redFlag": false,
+    "localized": true
+  },
+  {
+    "id": "skin_spots",
+    "labelPt": "Manchas na pele",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/skin_spots.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Manchas na pele",
+    "regionIds": ["skin"],
+    "redFlag": false,
+    "localized": false
+  },
+  {
+    "id": "swelling",
+    "labelPt": "Inchaço",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/swelling.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Inchaço",
+    "regionIds": ["right_arm", "left_arm", "right_leg", "left_leg", "skin", "eyes"],
+    "redFlag": false,
+    "localized": true
+  },
+  {
+    "id": "mouth_throat_swelling",
+    "labelPt": "Boca ou garganta inchada",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/mouth_throat_swelling.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Inchaço na boca ou garganta",
+    "regionIds": ["mouth", "throat"],
+    "redFlag": true,
+    "localized": false
+  },
+  {
+    "id": "burn",
+    "labelPt": "Queimadura",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/burn.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Queimadura",
+    "regionIds": ["skin", "right_arm", "left_arm", "right_leg", "left_leg"],
+    "redFlag": false,
+    "localized": true
+  },
+  {
+    "id": "fall_or_hit",
+    "labelPt": "Queda ou pancada",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/fall_or_hit.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Queda ou pancada",
+    "regionIds": ["head", "right_arm", "left_arm", "right_leg", "left_leg", "back"],
+    "redFlag": false,
+    "localized": true
+  },
+  {
+    "id": "cut",
+    "labelPt": "Corte",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/cut.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Corte",
+    "regionIds": ["skin", "right_arm", "left_arm", "right_leg", "left_leg", "head"],
+    "redFlag": false,
+    "localized": true
+  },
+  {
+    "id": "weakness",
+    "labelPt": "Fraqueza",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/weakness.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Fraqueza",
+    "regionIds": ["whole_body"],
+    "redFlag": false,
+    "localized": false
+  },
+  {
+    "id": "one_side_weakness",
+    "labelPt": "Fraqueza num lado",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/one_side_weakness.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Fraqueza de um lado do corpo",
+    "regionIds": ["right_arm", "left_arm", "right_leg", "left_leg", "head", "whole_body"],
+    "redFlag": true,
+    "localized": false
+  },
+  {
+    "id": "face_droop",
+    "labelPt": "Rosto torto",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/face_droop.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Rosto torto",
+    "regionIds": ["head", "mouth"],
+    "redFlag": true,
+    "localized": false
+  },
+  {
+    "id": "tingling",
+    "labelPt": "Formigamento",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/tingling.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Formigamento",
+    "regionIds": ["right_arm", "left_arm", "right_leg", "left_leg"],
+    "redFlag": false,
+    "localized": true
+  },
+  {
+    "id": "seizure",
+    "labelPt": "Convulsão",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/seizure.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Convulsão",
+    "regionIds": ["head", "whole_body"],
+    "redFlag": true,
+    "localized": false
+  },
+  {
+    "id": "blurred_vision",
+    "labelPt": "Visão embaçada",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/blurred_vision.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Visão embaçada",
+    "regionIds": ["eyes", "head"],
+    "redFlag": false,
+    "localized": false
+  },
+  {
+    "id": "painful_urination",
+    "labelPt": "Dor ao urinar",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/painful_urination.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Dor ao urinar",
+    "regionIds": ["genitals", "belly"],
+    "redFlag": false,
+    "localized": false
+  },
+  {
+    "id": "anxiety_attack",
+    "labelPt": "Crise de ansiedade",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/anxiety_attack.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Crise de ansiedade",
+    "regionIds": ["chest", "whole_body"],
+    "redFlag": false,
+    "localized": false
+  },
+  {
+    "id": "animal_bite",
+    "labelPt": "Picada de animal",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/animal_bite.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "Picada de animal",
+    "regionIds": ["skin", "right_arm", "left_arm", "right_leg", "left_leg"],
+    "redFlag": true,
+    "localized": true
+  }
+]

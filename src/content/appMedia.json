@@ -1,0 +1,52 @@
+[
+  {
+    "id": "welcome_1",
+    "labelPt": "Este app ajuda você a explicar o que sente.",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/welcome_1.mp4",
+      "status": "pending"
+    },
+    "review": "pending"
+  },
+  {
+    "id": "welcome_2",
+    "labelPt": "Mostre a tela ao profissional de saúde.",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/welcome_2.mp4",
+      "status": "pending"
+    },
+    "review": "pending"
+  },
+  {
+    "id": "welcome_3",
+    "labelPt": "Seus dados ficam só neste celular.",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/welcome_3.mp4",
+      "status": "pending"
+    },
+    "review": "pending"
+  },
+  {
+    "id": "rights_decree",
+    "labelPt": "Seu direito a atendimento em Libras no SUS.",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/rights_decree.mp4",
+      "status": "pending"
+    },
+    "review": "pending"
+  },
+  {
+    "id": "privacy",
+    "labelPt": "Quem usa este celular pode ver os seus dados.",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/privacy.mp4",
+      "status": "pending"
+    },
+    "review": "pending"
+  }
+]

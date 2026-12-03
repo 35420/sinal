@@ -1,0 +1,104 @@
+{
+ "labels": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "I",
+  "L",
+  "M",
+  "N",
+  "O",
+  "P",
+  "Q",
+  "R",
+  "S",
+  "T",
+  "U",
+  "V",
+  "W",
+  "Y",
+  "Letra com movimento"
+ ],
+ "movingLabel": "Letra com movimento",
+ "movingLetters": [
+  "H",
+  "J",
+  "K",
+  "X",
+  "Z"
+ ],
+ "threshold": 0.7,
+ "accuracyUnseenPeople": 0.9359,
+ "trainedAt": "2026-12-02",
+ "dataset": "Brazilian Sign Language - Alphabet Landmarks (gabiru420, MIT) e Libras - Brazilian Sign Language (Gabriel Braga, ODbL), no Kaggle",
+ "report": {
+  "prova": {
+   "heitorccf": {
+    "accuracy": 0.9908,
+    "answered": 0.9885,
+    "worst": {
+     "D": 0.867,
+     "N": 0.939,
+     "A": 1.0,
+     "B": 1.0
+    }
+   },
+   "larissadesouzacosta": {
+    "accuracy": 0.9359,
+    "answered": 0.9191,
+    "worst": {
+     "F": 0.431,
+     "S": 0.573,
+     "P": 0.882,
+     "T": 0.921
+    }
+   }
+  },
+  "uma_base_fora": {
+   "gabiru420": {
+    "accuracy": 0.9569,
+    "answered": 0.9329,
+    "worst": {
+     "I": 0.268,
+     "R": 0.941,
+     "E": 0.967,
+     "F": 0.983
+    }
+   },
+   "gabrielbraga2536": {
+    "accuracy": 0.8879,
+    "answered": 0.92,
+    "worst": {
+     "T": 0.25,
+     "N": 0.481,
+     "E": 0.565,
+     "F": 0.62
+    }
+   },
+   "heitorccf": {
+    "accuracy": 0.9898,
+    "answered": 0.9675,
+    "worst": {
+     "D": 0.857,
+     "N": 0.928,
+     "A": 1.0,
+     "B": 1.0
+    }
+   },
+   "larissadesouzacosta": {
+    "accuracy": 0.9362,
+    "answered": 0.9118,
+    "worst": {
+     "F": 0.507,
+     "S": 0.564,
+     "P": 0.882,
+     "R": 0.895
+    }
+   }
+  }
+ }
+}

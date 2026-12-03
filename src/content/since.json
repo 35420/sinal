@@ -1,0 +1,57 @@
+[
+  {
+    "id": "since_now",
+    "labelPt": "Agora",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/since_now.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "agora"
+  },
+  {
+    "id": "since_today",
+    "labelPt": "Hoje",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/since_today.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "hoje"
+  },
+  {
+    "id": "since_yesterday",
+    "labelPt": "Ontem",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/since_yesterday.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "ontem"
+  },
+  {
+    "id": "since_days_2_3",
+    "labelPt": "2 ou 3 dias",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/since_days_2_3.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "há 2 ou 3 dias"
+  },
+  {
+    "id": "since_week_or_more",
+    "labelPt": "1 semana ou mais",
+    "pictogram": null,
+    "video": {
+      "src": "/videos/since_week_or_more.mp4",
+      "status": "pending"
+    },
+    "review": "pending",
+    "summaryPt": "há 1 semana ou mais"
+  }
+]

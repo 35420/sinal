@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.mp4 binary
+*.jpg binary
+*.woff2 binary
+*.task binary
+*.wasm binary
+*.bat text eol=crlf
+*.jar binary
